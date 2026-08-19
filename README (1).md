@@ -24,8 +24,6 @@ EDA + modelo de regresión logística sobre 1,000 solicitudes de crédito reales
 Consolidación y limpieza de un año completo (365 días) de datos financieros reales de un restaurante, con detección y documentación transparente de errores de origen, y dashboard interactivo en Power BI.
 `Python` `Power BI` `Power Query` `DAX`
 
-**+1 proyecto de análisis exploratorio en retail** (Global Superstore) — ver repositorios.
-
 ## 📫 Contacto
 
 [LinkedIn](https://linkedin.com/in/nicolas-gonzalez-pelaez) · ngonzalezpelaez@gmail.com · Zipaquirá, Colombia
